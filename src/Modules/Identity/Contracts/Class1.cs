@@ -1,4 +1,4 @@
-﻿namespace Helpdesk.Modules.Identity.Contracts;
+namespace Basira.Modules.Identity.Contracts;
 
 public class Class1
 {

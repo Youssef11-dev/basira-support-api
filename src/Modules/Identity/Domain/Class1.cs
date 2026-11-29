@@ -1,4 +1,4 @@
-﻿namespace Helpdesk.Modules.Identity.Domain;
+namespace Basira.Modules.Identity.Domain;
 
 public class Class1
 {

@@ -1,7 +1,7 @@
-﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Helpdesk.Modules.Identity.Infrastructure;
+namespace Basira.Modules.Identity.Infrastructure;
 
 public static class IdentityInfrastructureModule
 {

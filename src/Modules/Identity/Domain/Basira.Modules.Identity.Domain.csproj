@@ -1,7 +1,7 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\BuildingBlocks\Helpdesk.BuildingBlocks.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\Basira.BuildingBlocks.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

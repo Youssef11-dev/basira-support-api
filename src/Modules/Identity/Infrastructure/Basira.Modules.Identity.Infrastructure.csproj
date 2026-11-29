@@ -1,7 +1,7 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\Application\Helpdesk.Modules.Identity.Application.csproj" />
+    <ProjectReference Include="..\Application\Basira.Modules.Identity.Application.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,4 +1,4 @@
-﻿namespace Helpdesk.BuildingBlocks;
+namespace Basira.BuildingBlocks;
 
 public class Class1
 {
