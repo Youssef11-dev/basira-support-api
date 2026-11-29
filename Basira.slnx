@@ -23,4 +23,8 @@
   <Folder Name="/src/Modules/Identity/Infrastructure/">
     <Project Path="src/Modules/Identity/Infrastructure/Basira.Modules.Identity.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Architecture.Tests/">
+    <Project Path="tests/Architecture.Tests/Basira.Architecture.Tests.csproj" />
+  </Folder>
 </Solution>
