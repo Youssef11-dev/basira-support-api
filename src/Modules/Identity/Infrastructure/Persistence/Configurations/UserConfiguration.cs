@@ -1,12 +1,10 @@
-﻿
-
-using Basira.Modules.Identity.Domain.Organizations;
+﻿using Basira.Modules.Identity.Domain.Organizations;
 using Basira.Modules.Identity.Domain.Users;
 
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace Basira.Modules.Identity.Infrastructure.Configurations;
+namespace Basira.Modules.Identity.Infrastructure.Persistence.Configurations;
 
 internal sealed class UserConfiguration : IEntityTypeConfiguration<User>
 {
@@ -33,7 +31,6 @@ internal sealed class UserConfiguration : IEntityTypeConfiguration<User>
         builder.HasOne<Organization>()
     .WithMany()
     .HasForeignKey(u => u.OrganizationId).OnDelete(DeleteBehavior.Restrict);
-        builder.HasIndex(u => new { u.OrganizationId, u.Email })
-    .IsUnique();
+        builder.HasIndex(u => u.Email).IsUnique();
     }
 }
