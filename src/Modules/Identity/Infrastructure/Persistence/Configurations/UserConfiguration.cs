@@ -31,7 +31,6 @@ internal sealed class UserConfiguration : IEntityTypeConfiguration<User>
         builder.HasOne<Organization>()
     .WithMany()
     .HasForeignKey(u => u.OrganizationId).OnDelete(DeleteBehavior.Restrict);
-        builder.HasIndex(u => new { u.OrganizationId, u.Email })
-    .IsUnique();
+        builder.HasIndex(u => u.Email).IsUnique();
     }
 }
