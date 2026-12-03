@@ -27,4 +27,7 @@
   <Folder Name="/tests/Architecture.Tests/">
     <Project Path="tests/Architecture.Tests/Basira.Architecture.Tests.csproj" />
   </Folder>
+  <Folder Name="/tests/Identity.UnitTests/">
+    <Project Path="tests/Identity.UnitTests/Basira.Modules.Identity.UnitTests.csproj" />
+  </Folder>
 </Solution>
