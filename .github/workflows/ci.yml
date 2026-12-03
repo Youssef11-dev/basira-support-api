@@ -10,6 +10,11 @@ jobs:
   build-and-test:
     runs-on: ubuntu-latest
 
+    env:
+      # Program.cs throws without a connection string. EF tools build the host
+      # to read the model; this value is never used to connect.
+      ConnectionStrings__Default: "Host=localhost;Database=ci;Username=ci;Password=ci"
+
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -22,8 +27,23 @@ jobs:
       - name: Restore
         run: dotnet restore
 
+      - name: Check formatting
+        run: dotnet format --verify-no-changes --no-restore
+
       - name: Build
         run: dotnet build --no-restore --configuration Release
 
       - name: Test
         run: dotnet test --no-build --configuration Release --verbosity normal
+
+      - name: Install EF Core tools
+        run: dotnet tool install --global dotnet-ef
+
+      - name: Check migrations are up to date
+        run: >
+          dotnet ef migrations has-pending-model-changes
+          --project src/Modules/Identity/Infrastructure
+          --startup-project src/Host
+          --context IdentityDbContext
+          --configuration Release
+          --no-build
