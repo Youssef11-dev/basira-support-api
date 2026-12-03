@@ -1,5 +1,7 @@
 using System.Reflection;
+
 using NetArchTest.Rules;
+
 using Xunit;
 
 namespace Basira.Architecture.Tests;

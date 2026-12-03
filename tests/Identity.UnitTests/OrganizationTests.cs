@@ -42,7 +42,7 @@ public class OrganizationTests
         org.Rename(" Acme2  ");
 
         Assert.Equal("Acme2", org.Name);
-        
+
     }
     [Theory]
     [InlineData("")]
@@ -60,7 +60,7 @@ public class OrganizationTests
         var org = Organization.Create("  Acme  ", Now);
 
         var name = new string('a', Organization.NameMaxLength + 1);
-        
+
         Assert.Throws<DomainException>(() => org.Rename(name));
     }
 
