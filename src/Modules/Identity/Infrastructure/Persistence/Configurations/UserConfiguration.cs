@@ -1,12 +1,10 @@
-﻿
-
-using Basira.Modules.Identity.Domain.Organizations;
+﻿using Basira.Modules.Identity.Domain.Organizations;
 using Basira.Modules.Identity.Domain.Users;
 
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace Basira.Modules.Identity.Infrastructure.Configurations;
+namespace Basira.Modules.Identity.Infrastructure.Persistence.Configurations;
 
 internal sealed class UserConfiguration : IEntityTypeConfiguration<User>
 {
